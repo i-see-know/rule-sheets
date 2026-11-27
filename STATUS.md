@@ -22,5 +22,5 @@ public: true
 - [x] リコールの動画のリンクを足した（2026-11-12・data は inst-video の jobs/recall/make_sheet.py から）
 - [x] ゴッズ・プレイグラウンドを動画の最終の字幕と突き合わせて直した（2026-11-21・用語をラウンド／アクションに統一・拡大は矢印の先ごと・遠征で振るのは自分の兵ほか）
 - [x] メディコのページと印刷用 PDF を足した（2026-11-28・data は inst-video の jobs/medico_rules/make_sheet.py。PDF は和訳の作業で作った早見表で、出版社の絵を使っている＝持ち主の判断で載せた）
-- [ ] メディコの動画のリンク（動画を公開してから・make_sheet.py に video_url）
+- [x] メディコの動画のリンク（2026-11-28 公開）
 - [ ] ゴッズ・プレイグラウンドの動画のリンク（本人が動画を公開してから・data は inst-video の jobs/gods_playground/make_sheet.py に video_url）
