@@ -54,9 +54,9 @@ footer { font-size: .8rem; color: var(--mute); }
 """
 
 
-def doc(title: str, body: str, desc: str) -> str:
+def doc(title: str, body: str, desc: str, lang: str = "ja") -> str:
     return f"""<!doctype html>
-<html lang="ja">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -75,15 +75,22 @@ def doc(title: str, body: str, desc: str) -> str:
 """
 
 
-def cite(srcs: list[dict]) -> str:
+def cite(srcs: list[dict], sep: str = "・") -> str:
     out = []
     for s in srcs:
         lab = html.escape(s["label"])
         out.append(f'<a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{lab}</a>' if s.get("url") else lab)
-    return "・".join(out)
+    return sep.join(out)
+
+
+# 英語のページ（data の "lang": "en"・メディコのルール解説の英語版 2026-11-30）。日本語のページは今までどおり
+EN = {"sheet": "Quick Reference", "kicker": "Companion to the rules video", "video": "Rules video", "toc": "Contents", "sep": " · ",
+      "back": "Board game quick references"}
 
 
 def game_page(g: dict) -> str:
+    en = g.get("lang") == "en"
+    sep = EN["sep"] if en else "・"
     secs = []
     for i, sec in enumerate(g["sections"]):
         parts, cur = [], []
@@ -93,24 +100,25 @@ def game_page(g: dict) -> str:
                     parts.append('<ol class="items">' + "".join(cur) + "</ol>"); cur = []
                 parts.append('<ul class="tbl">' + "".join(f"<li>{html.escape(x)}</li>" for x in it["table"]) + "</ul>")
             else:
-                cur.append(f'<li><span class="t">{html.escape(it["text"])}</span><span class="src">{cite(it.get("src", []))}</span></li>')
+                cur.append(f'<li><span class="t">{html.escape(it["text"])}</span><span class="src">{cite(it.get("src", []), sep)}</span></li>')
         if cur:   # 章の "start" で番号の数え始めを変える（フェイズの番号に合わせる・無い章は 1 から）
             st = f' start="{int(sec["start"])}"' if sec.get("start") else ""
             parts.append(f'<ol class="items"{st}>' + "".join(cur) + "</ol>")
         secs.append(f'<section id="s{i}"><h2>{html.escape(sec["h"])}</h2>{"".join(parts)}</section>')
     nav = "".join(f'<a href="#s{i}">{html.escape(s["h"])}</a>' for i, s in enumerate(g["sections"]))
-    video = f'・<a href="{html.escape(g["video_url"])}" target="_blank" rel="noopener">ルール解説動画</a>' if g.get("video_url") else ""
+    video = f'{sep}<a href="{html.escape(g["video_url"])}" target="_blank" rel="noopener">{EN["video"] if en else "ルール解説動画"}</a>' if g.get("video_url") else ""
     if g.get("pdf"):   # 配る用の PDF（data\ に置いた物を docs\<slug>\ へ写す・無いゲームは今までどおり）
-        video += f'・<a href="{html.escape(g["pdf"]["file"])}">{html.escape(g["pdf"].get("label", "PDF"))}</a>'
-    body = f"""  <p class="back"><a href="../">{SITE_TITLE}</a>{video}</p>
+        video += f'{sep}<a href="{html.escape(g["pdf"]["file"])}">{html.escape(g["pdf"].get("label", "PDF"))}</a>'
+    sheet = EN["sheet"] if en else "早見表"
+    body = f"""  <p class="back"><a href="../">{EN["back"] if en else SITE_TITLE}</a>{video}</p>
   <header style="display:grid;gap:10px">
-    <h1>{html.escape(g["title"])} 早見表<small>{html.escape(g.get("kicker", "ルール解説動画の補足"))}</small></h1>
+    <h1>{html.escape(g["title"])} {sheet}<small>{html.escape(g.get("kicker", EN["kicker"] if en else "ルール解説動画の補足"))}</small></h1>
     <p class="lead">{html.escape(g["lead"])}</p>
-    <nav aria-label="目次">{nav}</nav>
+    <nav aria-label="{EN["toc"] if en else "目次"}">{nav}</nav>
   </header>
   {"".join(secs)}
   <footer>{html.escape(g.get("footer", ""))}</footer>"""
-    return doc(f'{g["title"]} 早見表', body, g["lead"])
+    return doc(f'{g["title"]} {sheet}', body, g["lead"], "en" if en else "ja")
 
 
 def index_page(games: list[dict]) -> str:

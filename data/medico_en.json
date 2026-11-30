@@ -1,0 +1,911 @@
+{
+ "slug": "medico_en",
+ "lang": "en",
+ "title": "Medico",
+ "title_en": "English",
+ "published": "2026-11",
+ "kicker": "Player quick reference",
+ "lead": "Round sequence, secondary and main actions, Prestige duels and final scoring, plus everything the video only touched on: all 19 Favor cards, the 10 owl abilities and the Rod conditions. Under each line are the English rulebook pages, and posts by the publisher and designer on BoardGameGeek that fill gaps in the rulebook. Made by the video's creator with help from AI; unofficial. When in doubt, check the rulebook and the card text.",
+ "footer": "Medico (Stefan Feld · Hall Games / English edition Pegasus Spiele · 2026). Not an official publisher document. BGG answers are not official errata.",
+ "sections": [
+  {
+   "h": "The game",
+   "items": [
+    {
+     "text": "You are traveling Barbers. Move from town to town, collect Remedies on the road, sell them at Market stalls, deliver Letters and train Apprentices. Most points at the end wins.",
+     "src": [
+      {
+       "label": "Rulebook p.2"
+      },
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "4 players: 8 rounds (the game ends in the round the Medicus returns to his starting Location). 3 players: 9 rounds. 2 players: until the Location card deck runs out (8 rounds).",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      },
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Prestige is not points. It is your strength in Prestige duels, and the tiebreaker.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Round sequence",
+   "start": 1,
+   "items": [
+    {
+     "text": "The Medicus moves (from round 2): one Location clockwise, and gains 2 Prestige. With 2 players, the neutral Barber also moves (see below).",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      },
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Choose destinations: everyone at the same time, secretly, with the Selection dial, kept face down. You can't choose your current Location; you may choose the same one as someone else.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "Turns: starting player first, then clockwise (see Your turn).",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "End of round: Prestige duels (see below), then pass the starting player figure clockwise.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      },
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Your turn",
+   "start": 1,
+   "items": [
+    {
+     "text": "Reveal your Selection dial.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "Place your Barber on the Market stall of your current Location (in round 1 it is already there).",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "Move along the central ring road, the shorter way, to your destination.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      }
+     ]
+    },
+    {
+     "text": "Secondary actions: on the ring road you only collect Remedies. On the path into your destination, the 5 actions in the order shown (below).",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3783397"
+      }
+     ]
+    },
+    {
+     "text": "Main action: exactly 1 at your destination (below). Your Barber stays on that action space until your next turn.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      }
+     ]
+    },
+    {
+     "text": "End of turn: place new Knowledge markers, check Rod conditions, refill (below).",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      }
+     ]
+    },
+    {
+     "text": "All optional except Pay Apprentices and the main action.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Secondary actions",
+   "items": [
+    {
+     "text": "Collect Remedies (ring road): from the Remedy spaces you pass, up to 1 of each type. Store them in an empty bag on your Player board (2 bags, 1 each) or on a matching symbol of a Recipe book.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "A Recipe book with 2 Remedies is complete: 2 Prestige for 2 identical Remedies, 1 for different ones. Flip it onto your Player board; it scores at the end.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Placed Remedies can't move between bags and books. You may return bag Remedies to the supply any time to free a bag.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Sell Remedies: from your bags onto matching empty spaces of the Market stall, one at a time. Gain Coins equal to the empty spaces before placing (1–3). Selling early pays more.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Whoever fills the last space returns those Remedies to the supply and takes the Market stall tile face down. One sale uses only 1 Market stall: you can't sell to the new stall revealed this turn.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3770054"
+      }
+     ]
+    },
+    {
+     "text": "If a Knowledge marker (owl) is on the stall, whoever sells at least 1 Remedy there takes it.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Pay Apprentices (mandatory): if you sold at least 1 Remedy this turn, every other player with an Apprentice at this Location takes 1 Coin from the supply (1 per player, however many you sold; your Coins don't drop).",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Deliver a Letter: at the Location your top Letter's large coat of arms shows, take 1 Coin or 1 Prestige. Keep the Letter, and take this Location's Letter on top as your next destination. If none are left, you can't take one, and can't deliver any more.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Buy a Recipe book: 1 Coin, only if one of your 2 spaces for unfinished books is free.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    },
+    {
+     "text": "Meet the Medicus: if he is there, pay 2 Coins for 1 Knowledge marker. You place it at the end of your turn.",
+     "src": [
+      {
+       "label": "Rulebook p.8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Main actions (exactly 1)",
+   "items": [
+    {
+     "text": "Spaces never fill up: you can choose any of the 4 even if other Barbers are there.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      },
+      {
+       "label": "Designer Stefan Feld (BGG)",
+       "url": "https://boardgamegeek.com/thread/3781553"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3770054"
+      }
+     ]
+    },
+    {
+     "text": "Take Coins: 2 from the supply.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      }
+     ]
+    },
+    {
+     "text": "Favor card: take the top card of this Location's stack. Unless the card says otherwise, play it any time during your own turn (even right away). Discard after use; no hand limit.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      }
+     ]
+    },
+    {
+     "text": "Train an Apprentice: pay the cost of the cheapest empty Apprentice space at this Location and place your next Apprentice from your Player board. Gain the Prestige shown on your Player board. Only 1 of your Apprentices per Location.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      }
+     ]
+    },
+    {
+     "text": "Buy Instruments: 1 for 1 Coin. If another Barber (neutral too) or the Medicus is there, 2 for 3 Coins, one from each stack (never 2 from one stack). Place them above your Player board from the left; stack identical ones. Gain all Coins and Prestige shown each time, stacking included.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "End of your turn",
+   "items": [
+    {
+     "text": "Place the Knowledge markers you took this turn on ability spaces of your Player board. Lasting abilities don't work on the turn you get them; after that they also work on other players' turns and in this round's Prestige duels. Immediate effects (Boredom) apply at once.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      },
+      {
+       "label": "Rulebook p.12"
+      }
+     ]
+    },
+    {
+     "text": "Rod of Asclepius: the first time you meet a condition, take a Rod — the first player gets gold, the second silver.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      },
+      {
+       "label": "Rulebook p.12"
+      }
+     ]
+    },
+    {
+     "text": "Refill: only the empty Favor card, Instrument, Recipe book and Market stall spaces, 1 each from the piles beside the Scoring board. If a pile runs out, the space stays empty.",
+     "src": [
+      {
+       "label": "Rulebook p.9"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3796068"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Prestige duels (end of round)",
+   "items": [
+    {
+     "text": "Starting at the Medicus's Location and going clockwise, there is a duel wherever 2 or more figures (Barbers or the Medicus) are. Apprentices don't count.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Highest Prestige wins. On a tie, the marker stacked higher on the Prestige track wins. A marker moving onto an occupied space goes on top.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756585"
+      }
+     ]
+    },
+    {
+     "text": "A winning Barber takes 1 more main action at this Location, different from the one on their turn. Favor cards can't be used for it.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      },
+      {
+       "label": "Designer Stefan Feld (BGG)",
+       "url": "https://boardgamegeek.com/thread/3780793"
+      }
+     ]
+    },
+    {
+     "text": "The winner (even the Medicus) loses 1 Prestige.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "If the Medicus or the neutral Barber wins, instead place a Knowledge marker on this Location's Market stall. The next player to sell there takes it.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Final scoring",
+   "items": [
+    {
+     "text": "(completed Recipe books + 1) × (Market stall tiles + 1). Example: 3 books and 2 stalls = 4 × 3 = 12 points.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Apprentices in towns: 2–6 points each, as shown on your Player board.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Letters: every Letter in your stack, delivered or not, scores 1 point (+1 per Courier marker).",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      },
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Designer Stefan Feld (BGG)",
+       "url": "https://boardgamegeek.com/thread/3764201"
+      }
+     ]
+    },
+    {
+     "text": "Instruments: 1–4 points each, depending on their position above your Player board. Rods: gold 4, silver 2.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Leftover Coins and Remedies: 1 point per 2, combined.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "Unused Favor cards: 2 points each (missing from the rules text; shown in the scoring example and confirmed by the publisher).",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      }
+     ]
+    },
+    {
+     "text": "Tie: more Prestige wins; if still tied, the marker stacked higher.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Knowledge markers (owls)",
+   "items": [
+    {
+     "text": "All owls look the same. Place each on one of the 10 kinds of ability spaces on your Player board; the space gives the ability.",
+     "src": [
+      {
+       "label": "Rulebook p.3"
+      },
+      {
+       "label": "Rulebook p.12"
+      }
+     ]
+    },
+    {
+     "text": "Haggling: when selling, gain Coins equal to the Remedy icons on the Market stall tile (covered icons count).",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Luminary: when you complete a Recipe book, besides the usual Prestige, 2 points for 1 star on the book, 3 for 2 stars.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Obolus: when Remedies are sold where your Apprentice is, 1 Coin per Remedy sold (also on your own sales).",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Messenger's Fee: 1 Prestige and 1 Coin now; from then on, take both rewards for each delivered Letter.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Jack of all Trades: when you win a Prestige duel, take all the main actions you didn't take on your turn.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Privilege: at the start of your turn, put the Remedy shown opposite your current Location into an empty bag.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Boredom: 4 points immediately.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Specialist: at the end, 5 points per type of Instrument you have 3 or more of.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Courier: at the end, +1 point per Letter for each of these markers.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    },
+    {
+     "text": "Extra bag: 1 more bag, and during your turn you may move Remedies from bags to Recipe books (never back).",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      },
+      {
+       "label": "Player board text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Rods of Asclepius (7 conditions · gold 4 / silver 2)",
+   "items": [
+    {
+     "text": "6 Letters / 15 Prestige / 5 owls / 6 different Instruments / 4 completed Recipe books / 5 Market stall tiles / Apprentices in 5 Locations.",
+     "src": [
+      {
+       "label": "Rulebook p.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Favor cards (19 kinds, one-time use)",
+   "items": [
+    {
+     "text": "Individual Path: if a player before you chose the same destination, change yours (everyone starts with this one).",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Early Bird: take any 1 main action at the Location where your turn starts.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Optimal Conditions: take a Rod of Asclepius while 1 requirement short.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Friendly Gift: at your starting Location or destination, 2 Coins for each other figure there.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Sticky Fingers: after your main action, take any number of Remedies from a Market stall, and gain 2 points.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "High Demand: sell 1 Remedy that doesn't match the stall's symbol.",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Rich Find: when collecting, pick 1 type and take as many of it as you can store.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Free Choice: take the longer path instead of the shorter one.",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Hard Cash: pay 3 Coins to take all main actions at your destination instead of 1.",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Happy Stay: stay at your current Location; instead of collecting, take any 1 Remedy, then continue from placing your Barber on the stall.",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Glorious Deed: 2 Prestige immediately.",
+     "src": [
+      {
+       "label": "Rulebook p.11"
+      },
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Private Lessons: at the Medicus's Location, 3 Coins for 2 Knowledge markers (instead of 2 Coins for 1).",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Privileged Trade: when you sell the last Remedy space of a stall, draw 2 Favor cards.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Good Friendship: if 3 or more figures (you included) are at your Location, 4 points.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Wise Foresight: when you deliver a Letter, you may also deliver the Letter of the Location shown on the one you just took (with its reward).",
+     "src": [
+      {
+       "label": "Favor card text"
+      },
+      {
+       "label": "Rulebook p.11"
+      }
+     ]
+    },
+    {
+     "text": "Mutual Exchange: at your destination, swap any 2 of your Instruments with the ones on display.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Free Bonus: when you buy 2 Instruments, draw 1 more from the pile.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "Generous Gift: when you buy exactly 1 Instrument, take the other stack's top Instrument for free (even alone at the Location).",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    },
+    {
+     "text": "High Return: sell 1 of your Instruments for 5 Coins.",
+     "src": [
+      {
+       "label": "Favor card text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "With 2 or 3 players",
+   "items": [
+    {
+     "text": "3 players: 9 rounds; 2 neutral Apprentices at the Medicus's starting Location.",
+     "src": [
+      {
+       "label": "Rulebook p.5"
+      },
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    },
+    {
+     "text": "2 players: an unused color is the neutral Barber. At setup, reveal a Location card and place it and 2 neutral Apprentices there. Its Prestige starts at 2 (stacked on the Medicus's marker). Shuffle the 7 Location cards again as its deck. No starting Coins handed out: both players start with 3.",
+     "src": [
+      {
+       "label": "Rulebook p.5"
+      },
+      {
+       "label": "Rulebook p.6"
+      }
+     ]
+    },
+    {
+     "text": "2 players: from round 2, at the start of each round, reveal a Location card and move the neutral Barber there (it stays if the card shows its current Location). It gains 2 Prestige.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      },
+      {
+       "label": "Designer Stefan Feld (BGG)",
+       "url": "https://boardgamegeek.com/thread/3780900"
+      }
+     ]
+    },
+    {
+     "text": "2 players: it places a matching Remedy on the next empty space of that Location's stall; Apprentices are paid as usual. An owl on that stall goes back to the supply, even if the stall isn't full. A filled stall tile goes back to the box.",
+     "src": [
+      {
+       "label": "Rulebook p.7"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3780900"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3782735"
+      }
+     ]
+    },
+    {
+     "text": "2 players: the neutral Barber also duels; if it wins it loses 1 Prestige and puts an owl on that stall. The round in which the last Location card is revealed is the last round.",
+     "src": [
+      {
+       "label": "Rulebook p.10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Easy to get wrong",
+   "items": [
+    {
+     "text": "Each Location's Favor cards, Instruments, Recipe books and Market stalls are stacks of 3. Only the top one is used; you can't pick from below.",
+     "src": [
+      {
+       "label": "Rulebook p.4"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3796068"
+      }
+     ]
+    },
+    {
+     "text": "The Apprentice cost is that Location's Apprentice space (the English rules' \"your Player board\" is an error).",
+     "src": [
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      }
+     ]
+    },
+    {
+     "text": "On the ring road you only collect. Selling and Letters happen on the path into your destination.",
+     "src": [
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3756276"
+      },
+      {
+       "label": "Publisher Hall Games (BGG)",
+       "url": "https://boardgamegeek.com/thread/3783397"
+      }
+     ]
+    },
+    {
+     "text": "Favor cards can't be used for the extra main action from a won duel.",
+     "src": [
+      {
+       "label": "Designer Stefan Feld (BGG)",
+       "url": "https://boardgamegeek.com/thread/3780793"
+      }
+     ]
+    },
+    {
+     "text": "The rules say at which Location the neutral Apprentice goes, but not on which space.",
+     "src": [
+      {
+       "label": "Rulebook p.5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
