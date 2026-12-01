@@ -25,6 +25,6 @@ public: true
 - [x] メディコの動画のリンク（2026-11-28 公開）
 - [x] メディコの英語のページ medico_en（2026-11-30・data は inst-video の jobs/medico_rules_en/make_sheet.py）
 - [x] グレイルーンのページ（2026-12-01・字だけ・出版社の絵は入れない・data は inst-video の jobs/greylune_rules/make_sheet.py）
-- [ ] グレイルーンの動画のリンク（本人が動画を公開してから・make_sheet.py に video_url。限定公開のうちは載せない）
+- [x] グレイルーンの動画のリンク（2026-12-01 本人が公開・make_sheet.py に video_url）
 - [ ] メディコの英語のページに英語版の動画のリンク（英語版を公開してから・make_sheet.py に video_url）
 - [ ] ゴッズ・プレイグラウンドの動画のリンク（本人が動画を公開してから・data は inst-video の jobs/gods_playground/make_sheet.py に video_url）
